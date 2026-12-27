@@ -125,7 +125,6 @@
 {"k":"ashby:clerk:22d74851-1657-4dc6-9a44-b81900131486","t":1796409715.535404}
 {"k":"ashby:clerk:7635ac5c-bb36-48aa-a572-e467eb9ab429","t":1795945804.740954}
 {"k":"ashby:clerk:ed66dfef-9fd9-4f8d-9f28-1eb89788d033","t":1797029469.040341}
-{"k":"ashby:cursor:c30b1b69-518a-4fdd-a316-667380bcd608","t":1795812007.103718}
 {"k":"ashby:e2b:23043e12-632c-463b-857e-9e18cc223ef6","t":1797195206.218606}
 {"k":"ashby:e2b:2a86d352-77a2-4b32-9b36-7a0cef76262f","t":1797726461.582825}
 {"k":"ashby:e2b:3cbcdcca-41e3-4791-958e-6ab02b82ab19","t":1797029469.040341}
@@ -202,7 +201,6 @@
 {"k":"ashby:elevenlabs:8cf16203-4039-4bcb-828d-a3d3d6bab4a1","t":1796314660.356271}
 {"k":"ashby:elevenlabs:8d25dd85-5b50-4dfa-b410-273b1ddd437c","t":1796409715.535404}
 {"k":"ashby:elevenlabs:90cc8a34-1707-4aef-b509-94f94389d149","t":1796550728.133096}
-{"k":"ashby:elevenlabs:969bbf7d-037c-4965-812e-442105ce58c1","t":1795812007.103718}
 {"k":"ashby:elevenlabs:98f8ca46-95d1-40ad-8b41-f6d9c6860840","t":1796723130.598962}
 {"k":"ashby:elevenlabs:9aca205e-b2bc-405b-85d6-3d2aadbe49b1","t":1796409715.535404}
 {"k":"ashby:elevenlabs:9d13a6ac-6dfc-4bd1-bd81-d341b576c44e","t":1797541000.101842}
@@ -550,6 +548,7 @@
 {"k":"ashby:langchain:f07c1416-f126-4925-8606-5dd7c5a90f6f","t":1796409715.535404}
 {"k":"ashby:langchain:f5887f10-50e7-459f-80e4-4c22a7db77bd","t":1796900553.258648}
 {"k":"ashby:langchain:f71210f9-12e1-4726-88b9-ebafa194d5b2","t":1796409715.535404}
+{"k":"ashby:langchain:f7ac2b20-e069-420c-89a3-3e17efe1483b","t":1798414141.115743}
 {"k":"ashby:langchain:f7de4819-e7aa-4dfb-9acd-8b81ad8caf2c","t":1796409715.535404}
 {"k":"ashby:langchain:faeb56fd-e7d6-47d6-babe-e35315969206","t":1796409715.535404}
 {"k":"ashby:langchain:fc868832-3865-4f4a-8222-33422a7d3d96","t":1796409715.535404}
@@ -927,7 +926,6 @@
 {"k":"ashby:openai:1eb32675-b1a0-4c0a-9b57-19ceab07e9e0","t":1796409715.535404}
 {"k":"ashby:openai:1ebb467e-f9f9-40fd-8093-ae6572cbfb5f","t":1797029469.040341}
 {"k":"ashby:openai:1f148786-2e00-472a-96b9-0b29015980e1","t":1797785292.527414}
-{"k":"ashby:openai:1f1ea997-283b-4d49-b25b-e8dbe2491938","t":1795812007.103718}
 {"k":"ashby:openai:1f68b933-1b7f-46dd-9c55-6fe09f47fab7","t":1796375174.964295}
 {"k":"ashby:openai:1f7c6071-ad3a-4903-9b05-4684f5c1a7c8","t":1796218386.968604}
 {"k":"ashby:openai:1f99d5d3-4512-4247-aaba-3133a3dabf5a","t":1796797470.016948}
@@ -1246,7 +1244,6 @@
 {"k":"ashby:openai:6b8c6731-9bf0-4a0a-8e2f-46662f5a5073","t":1797601124.640395}
 {"k":"ashby:openai:6b8eed3a-d549-4df8-9ac7-134d4d52c600","t":1796409715.535404}
 {"k":"ashby:openai:6bddd87a-0aed-415e-86f0-eccb7dbd32f7","t":1797500114.944312}
-{"k":"ashby:openai:6c1d86d0-e89d-475b-a324-6c57fa30b345","t":1795812007.103718}
 {"k":"ashby:openai:6c21e5e0-a41c-4936-a278-dd7d2c88f25c","t":1796409715.535404}
 {"k":"ashby:openai:6c6f0e3b-56b1-4431-bb83-0f400772c730","t":1796434328.070886}
 {"k":"ashby:openai:6c88bfaa-7f1b-4175-82f1-6d484a516ca8","t":1796409715.535404}
@@ -1381,7 +1378,6 @@
 {"k":"ashby:openai:8f2d7c1e-7a76-4145-9a9d-b71a12ef9ad4","t":1796966113.649155}
 {"k":"ashby:openai:8f8e9acf-37e7-4085-9ab4-f794c186331a","t":1797433388.253186}
 {"k":"ashby:openai:8fb1615c-34bf-47c4-a1d1-b7b2f836bbd3","t":1796497432.882481}
-{"k":"ashby:openai:8ff67de2-7ee8-4d9d-bef4-dadabeeaf312","t":1795812007.103718}
 {"k":"ashby:openai:90c711dc-5f50-46e3-a5ab-82359a56d683","t":1796409715.535404}
 {"k":"ashby:openai:90cf64cc-4276-433f-bdf0-7cf69309bbd2","t":1796409715.535404}
 {"k":"ashby:openai:91653d95-27fc-44bd-bbb3-7078fd6a5718","t":1796409715.535404}
@@ -1670,7 +1666,6 @@
 {"k":"ashby:openai:d4983a0f-1004-4f27-94b3-e1a38c168c1a","t":1796409715.535404}
 {"k":"ashby:openai:d4cd5172-d4bc-4f9e-956e-c6bcaef1c355","t":1798078403.015855}
 {"k":"ashby:openai:d4dcd344-40cf-44d6-a7dd-172118eb0842","t":1796409715.535404}
-{"k":"ashby:openai:d4fed8a0-cf2a-49b1-b216-80d710827e16","t":1795812007.103718}
 {"k":"ashby:openai:d5331989-2a73-446c-be86-ca5379f27563","t":1796409715.535404}
 {"k":"ashby:openai:d5b65a7c-3294-453f-a674-4cb1c0e2aaa7","t":1796409715.535404}
 {"k":"ashby:openai:d5ee28a8-079f-4113-9430-79fb747877b6","t":1797552776.670424}
@@ -1899,7 +1894,6 @@
 {"k":"ashby:perplexity:5a4cec8b-5688-497c-a5ec-884f75d09511","t":1795945804.740954}
 {"k":"ashby:perplexity:5c561bd0-c180-4ee1-b079-647f3c20bdc0","t":1797029469.040341}
 {"k":"ashby:perplexity:5ec96ca1-319a-4b85-99ce-e06629099cf9","t":1796409715.535404}
-{"k":"ashby:perplexity:5fe2b80d-9d59-42bb-90e6-9a0b78d7d403","t":1795812007.103718}
 {"k":"ashby:perplexity:63785f62-07ac-4dc5-8f68-57779dddb1f3","t":1797476401.083284}
 {"k":"ashby:perplexity:63abf041-c7ba-4bd6-840c-1a4ac7925dee","t":1797195206.218606}
 {"k":"ashby:perplexity:69a251e2-25be-48d1-b38a-f7282ca034aa","t":1796966113.649155}
@@ -1927,7 +1921,6 @@
 {"k":"ashby:perplexity:859604e1-9ada-4833-97b3-51fe185b6ff7","t":1797195206.218606}
 {"k":"ashby:perplexity:87344412-2db9-42e9-919b-cf18872be670","t":1797766668.517926}
 {"k":"ashby:perplexity:883bd78f-c9cd-4ae5-afbf-b21f16f06a6f","t":1796140220.490686}
-{"k":"ashby:perplexity:886f4ab3-e691-45ed-b2db-069edf6f5413","t":1795812007.103718}
 {"k":"ashby:perplexity:89750227-f7fe-4e9f-bcdd-eada353163fd","t":1797601124.640395}
 {"k":"ashby:perplexity:89c2706a-e39e-4731-9224-6646a753c77b","t":1796409715.535404}
 {"k":"ashby:perplexity:8a976851-9bef-4b07-8d36-567fa9540aef","t":1796409715.535404}
@@ -2355,8 +2348,6 @@
 {"k":"greenhouse:affirm:8197543003","t":1797726461.582825}
 {"k":"greenhouse:affirm:8197742003","t":1797552776.670424}
 {"k":"greenhouse:affirm:8197744003","t":1797552776.670424}
-{"k":"greenhouse:affirm:8199161003","t":1795812007.103718}
-{"k":"greenhouse:affirm:8199163003","t":1795812007.103718}
 {"k":"greenhouse:affirm:8199288003","t":1797645225.46242}
 {"k":"greenhouse:affirm:8199419003","t":1797195206.218606}
 {"k":"greenhouse:affirm:8199421003","t":1797195206.218606}
@@ -2530,7 +2521,6 @@
 {"k":"greenhouse:airbnb:8325761","t":1796966113.649155}
 {"k":"greenhouse:airbnb:8327049","t":1797433388.253186}
 {"k":"greenhouse:airbnb:8327789","t":1796375174.964295}
-{"k":"greenhouse:airbnb:8329612","t":1795812007.103718}
 {"k":"greenhouse:airbnb:8330153","t":1797029469.040341}
 {"k":"greenhouse:airbnb:8331990","t":1795945804.740954}
 {"k":"greenhouse:airbnb:8334730","t":1796434328.070886}
@@ -2911,7 +2901,6 @@
 {"k":"greenhouse:cloudflare:8227192","t":1795898662.939114}
 {"k":"greenhouse:cloudflare:8227832","t":1796375174.964295}
 {"k":"greenhouse:cloudflare:8229993","t":1798218134.584839}
-{"k":"greenhouse:cloudflare:8229998","t":1795812007.103718}
 {"k":"greenhouse:cloudflare:8233344","t":1798277100.209267}
 {"k":"greenhouse:cloudflare:8234073","t":1797029469.040341}
 {"k":"greenhouse:cloudflare:8234130","t":1795945804.740954}
@@ -3002,7 +2991,6 @@
 {"k":"greenhouse:cloudflare:8306580","t":1798039789.969586}
 {"k":"greenhouse:cloudflare:8306604","t":1798315344.246088}
 {"k":"greenhouse:cloudflare:8311366","t":1798039789.969586}
-{"k":"greenhouse:cloudflare:8311376","t":1795812007.103718}
 {"k":"greenhouse:cloudflare:8312215","t":1796409715.535404}
 {"k":"greenhouse:cloudflare:8312254","t":1797970308.572828}
 {"k":"greenhouse:cloudflare:8312256","t":1797970308.572828}
@@ -3185,7 +3173,6 @@
 {"k":"greenhouse:cloudflare:8415946","t":1796314660.356271}
 {"k":"greenhouse:cloudflare:8416549","t":1798330894.298333}
 {"k":"greenhouse:cloudflare:8416989","t":1796314660.356271}
-{"k":"greenhouse:cloudflare:8417031","t":1795812007.103718}
 {"k":"greenhouse:cloudflare:8417466","t":1796314660.356271}
 {"k":"greenhouse:cloudflare:8417746","t":1796036462.814243}
 {"k":"greenhouse:cloudflare:8417964","t":1798277100.209267}
@@ -4302,9 +4289,7 @@
 {"k":"greenhouse:databricks:8909305002","t":1797970308.572828}
 {"k":"greenhouse:databricks:8910832002","t":1797433388.253186}
 {"k":"greenhouse:databricks:8910838002","t":1797240001.178297}
-{"k":"greenhouse:databricks:8910840002","t":1795812007.103718}
 {"k":"greenhouse:databricks:8910842002","t":1796218386.968604}
-{"k":"greenhouse:databricks:8910850002","t":1795812007.103718}
 {"k":"greenhouse:databricks:8910854002","t":1796218386.968604}
 {"k":"greenhouse:databricks:8910858002","t":1797645225.46242}
 {"k":"greenhouse:databricks:8910860002","t":1798399523.590288}
@@ -4436,16 +4421,10 @@
 {"k":"greenhouse:databricks:8959902002","t":1798149379.523236}
 {"k":"greenhouse:databricks:8960956002","t":1798330894.298333}
 {"k":"greenhouse:databricks:8960958002","t":1798330894.298333}
-{"k":"greenhouse:databricks:8960960002","t":1795812007.103718}
-{"k":"greenhouse:databricks:8960967002","t":1795812007.103718}
 {"k":"greenhouse:databricks:8960976002","t":1798330894.298333}
 {"k":"greenhouse:databricks:8961261002","t":1798192370.980232}
 {"k":"greenhouse:databricks:8963292002","t":1798105763.746383}
-{"k":"greenhouse:databricks:8963388002","t":1795812007.103718}
 {"k":"greenhouse:databricks:8963506002","t":1798399523.590288}
-{"k":"greenhouse:databricks:8964086002","t":1795812007.103718}
-{"k":"greenhouse:databricks:8964093002","t":1795812007.103718}
-{"k":"greenhouse:databricks:8964095002","t":1795812007.103718}
 {"k":"greenhouse:databricks:8965328002","t":1796966113.649155}
 {"k":"greenhouse:databricks:8966755002","t":1796140220.490686}
 {"k":"greenhouse:databricks:8966773002","t":1798078403.015855}
@@ -5375,13 +5354,11 @@
 {"k":"greenhouse:elastic:8303147","t":1797766668.517926}
 {"k":"greenhouse:elastic:8303149","t":1797766668.517926}
 {"k":"greenhouse:elastic:8303377","t":1795835051.956233}
-{"k":"greenhouse:elastic:8303379","t":1795812007.103718}
 {"k":"greenhouse:elastic:8303381","t":1797870999.420887}
 {"k":"greenhouse:elastic:8303384","t":1797870999.420887}
 {"k":"greenhouse:elastic:8303741","t":1795869699.980421}
 {"k":"greenhouse:elastic:8304875","t":1798315344.246088}
 {"k":"greenhouse:elastic:8306224","t":1796550728.133096}
-{"k":"greenhouse:elastic:8313394","t":1795812007.103718}
 {"k":"greenhouse:elastic:8313426","t":1797029469.040341}
 {"k":"greenhouse:elastic:8313433","t":1797319082.869689}
 {"k":"greenhouse:elastic:8314141","t":1797433388.253186}
@@ -5952,9 +5929,7 @@
 {"k":"greenhouse:flexport:8286860","t":1797433388.253186}
 {"k":"greenhouse:flexport:8287922","t":1796314660.356271}
 {"k":"greenhouse:flexport:8300314","t":1797665194.278043}
-{"k":"greenhouse:flexport:8304749","t":1795812007.103718}
 {"k":"greenhouse:flexport:8326088","t":1795835051.956233}
-{"k":"greenhouse:flexport:8330095","t":1795812007.103718}
 {"k":"greenhouse:flexport:8331539","t":1795869699.980421}
 {"k":"greenhouse:flexport:8332366","t":1795869699.980421}
 {"k":"greenhouse:flexport:8335626","t":1795945804.740954}
@@ -6179,7 +6154,6 @@
 {"k":"greenhouse:gitlab:8887241002","t":1797433388.253186}
 {"k":"greenhouse:gitlab:8887322002","t":1797917385.227838}
 {"k":"greenhouse:gitlab:8887399002","t":1796900553.258648}
-{"k":"greenhouse:gitlab:8887401002","t":1795812007.103718}
 {"k":"greenhouse:gitlab:8890971002","t":1796465373.04059}
 {"k":"greenhouse:gitlab:8891673002","t":1796036462.814243}
 {"k":"greenhouse:gitlab:8891698002","t":1797077238.249477}
@@ -6201,10 +6175,8 @@
 {"k":"greenhouse:gitlab:8912709002","t":1795945804.740954}
 {"k":"greenhouse:gitlab:8912969002","t":1796409715.535404}
 {"k":"greenhouse:gitlab:8913412002","t":1795945804.740954}
-{"k":"greenhouse:gitlab:8916232002","t":1795812007.103718}
 {"k":"greenhouse:gitlab:8916753002","t":1795835051.956233}
 {"k":"greenhouse:gitlab:8918216002","t":1796036462.814243}
-{"k":"greenhouse:gitlab:8918853002","t":1795812007.103718}
 {"k":"greenhouse:gitlab:8920177002","t":1796375174.964295}
 {"k":"greenhouse:gitlab:8920764002","t":1796635561.788494}
 {"k":"greenhouse:gitlab:8920912002","t":1796036462.814243}
@@ -7207,7 +7179,6 @@
 {"k":"greenhouse:mongodb:8412006","t":1798131636.583039}
 {"k":"greenhouse:mongodb:8412160","t":1798192370.980232}
 {"k":"greenhouse:mongodb:8412225","t":1796686438.148838}
-{"k":"greenhouse:mongodb:8412394","t":1795812007.103718}
 {"k":"greenhouse:mongodb:8412778","t":1797619102.529309}
 {"k":"greenhouse:mongodb:8413989","t":1796853657.345216}
 {"k":"greenhouse:mongodb:8414057","t":1798253112.309905}
@@ -7224,9 +7195,6 @@
 {"k":"greenhouse:mongodb:8418808","t":1798315344.246088}
 {"k":"greenhouse:mongodb:8418896","t":1796797470.016948}
 {"k":"greenhouse:mongodb:8418985","t":1796083260.562232}
-{"k":"greenhouse:mongodb:8419289","t":1795812007.103718}
-{"k":"greenhouse:mongodb:8419294","t":1795812007.103718}
-{"k":"greenhouse:mongodb:8419307","t":1795812007.103718}
 {"k":"greenhouse:mongodb:8419313","t":1798399523.590288}
 {"k":"greenhouse:mongodb:8419377","t":1796218386.968604}
 {"k":"greenhouse:mongodb:8428072","t":1796036462.814243}
@@ -7567,7 +7535,6 @@
 {"k":"greenhouse:pinterest:8258175","t":1796581850.218392}
 {"k":"greenhouse:pinterest:8262940","t":1796966113.649155}
 {"k":"greenhouse:pinterest:8267725","t":1797811833.188981}
-{"k":"greenhouse:pinterest:8268312","t":1795812007.103718}
 {"k":"greenhouse:pinterest:8268923","t":1797391602.158535}
 {"k":"greenhouse:pinterest:8269069","t":1798131636.583039}
 {"k":"greenhouse:pinterest:8274387","t":1796083260.562232}
@@ -7921,10 +7888,6 @@
 {"k":"greenhouse:ripple:8311680","t":1798039789.969586}
 {"k":"greenhouse:ripple:8311695","t":1798315344.246088}
 {"k":"greenhouse:ripple:8311707","t":1798399523.590288}
-{"k":"greenhouse:ripple:8325879","t":1795812007.103718}
-{"k":"greenhouse:ripple:8325881","t":1795812007.103718}
-{"k":"greenhouse:ripple:8328050","t":1795812007.103718}
-{"k":"greenhouse:ripple:8328060","t":1795812007.103718}
 {"k":"greenhouse:ripple:8328916","t":1796966113.649155}
 {"k":"greenhouse:ripple:8328926","t":1798399523.590288}
 {"k":"greenhouse:ripple:8328928","t":1796966113.649155}
@@ -8086,7 +8049,6 @@
 {"k":"greenhouse:robinhood:8327450","t":1798380782.549458}
 {"k":"greenhouse:robinhood:8329091","t":1796218386.968604}
 {"k":"greenhouse:robinhood:8329280","t":1798399523.590288}
-{"k":"greenhouse:robinhood:8329677","t":1795812007.103718}
 {"k":"greenhouse:robinhood:8331310","t":1796375174.964295}
 {"k":"greenhouse:robinhood:8331424","t":1798315344.246088}
 {"k":"greenhouse:robinhood:8331571","t":1795869699.980421}
@@ -8671,7 +8633,6 @@
 {"k":"greenhouse:stripe:8165515","t":1796409715.535404}
 {"k":"greenhouse:stripe:8165855","t":1797077238.249477}
 {"k":"greenhouse:stripe:8167558","t":1795945804.740954}
-{"k":"greenhouse:stripe:8168550","t":1795812007.103718}
 {"k":"greenhouse:stripe:8168813","t":1796797470.016948}
 {"k":"greenhouse:stripe:8170772","t":1796409715.535404}
 {"k":"greenhouse:stripe:8171095","t":1797391602.158535}
@@ -8869,7 +8830,6 @@
 {"k":"greenhouse:stripe:8267105","t":1797391602.158535}
 {"k":"greenhouse:stripe:8267839","t":1797703497.977004}
 {"k":"greenhouse:stripe:8267841","t":1797703497.977004}
-{"k":"greenhouse:stripe:8267847","t":1795812007.103718}
 {"k":"greenhouse:stripe:8268059","t":1796900553.258648}
 {"k":"greenhouse:stripe:8271657","t":1797240001.178297}
 {"k":"greenhouse:stripe:8271659","t":1797433388.253186}
@@ -8887,7 +8847,6 @@
 {"k":"greenhouse:stripe:8279850","t":1796409715.535404}
 {"k":"greenhouse:stripe:8279867","t":1797970308.572828}
 {"k":"greenhouse:stripe:8280264","t":1796966113.649155}
-{"k":"greenhouse:stripe:8280266","t":1795812007.103718}
 {"k":"greenhouse:stripe:8281536","t":1797195206.218606}
 {"k":"greenhouse:stripe:8282169","t":1797766668.517926}
 {"k":"greenhouse:stripe:8282171","t":1797195206.218606}
@@ -9169,15 +9128,8 @@
 {"k":"greenhouse:stripe:8419947","t":1797500114.944312}
 {"k":"greenhouse:stripe:8420283","t":1796140220.490686}
 {"k":"greenhouse:stripe:8420599","t":1796083260.562232}
-{"k":"greenhouse:stripe:8421000","t":1795812007.103718}
-{"k":"greenhouse:stripe:8421091","t":1795812007.103718}
 {"k":"greenhouse:stripe:8421102","t":1796083260.562232}
 {"k":"greenhouse:stripe:8421107","t":1796314660.356271}
-{"k":"greenhouse:stripe:8421263","t":1795812007.103718}
-{"k":"greenhouse:stripe:8421367","t":1795812007.103718}
-{"k":"greenhouse:stripe:8421387","t":1795812007.103718}
-{"k":"greenhouse:stripe:8421413","t":1795812007.103718}
-{"k":"greenhouse:stripe:8421434","t":1795812007.103718}
 {"k":"greenhouse:stripe:8421452","t":1795835051.956233}
 {"k":"greenhouse:stripe:8422270","t":1796140220.490686}
 {"k":"greenhouse:stripe:8429423","t":1797835886.049599}
@@ -9377,7 +9329,6 @@
 {"k":"greenhouse:twilio:8327527","t":1795835051.956233}
 {"k":"greenhouse:twilio:8327942","t":1796375174.964295}
 {"k":"greenhouse:twilio:8328586","t":1796218386.968604}
-{"k":"greenhouse:twilio:8330326","t":1795812007.103718}
 {"k":"greenhouse:twilio:8334053","t":1796520496.51127}
 {"k":"greenhouse:twilio:8346263","t":1796520496.51127}
 {"k":"greenhouse:twilio:8348199","t":1797895619.208092}
